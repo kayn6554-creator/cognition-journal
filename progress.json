@@ -1,0 +1,65 @@
+{
+  "snapshot_date": "2026-12-18",
+  "scope": "本学习分支",
+  "baseline": {
+    "rounds": 6,
+    "answered_ids": 60,
+    "total_ids": 60,
+    "index": "assessment/README.md",
+    "report": "assessment/report.md"
+  },
+  "lessons": [
+    {
+      "id": 0,
+      "title": "认识自己的认识",
+      "path": "lessons/00.md",
+      "status": "discussed"
+    },
+    {
+      "id": 1,
+      "title": "哲学与隐含前提",
+      "path": "lessons/01.md",
+      "status": "discussed"
+    },
+    {
+      "id": 2,
+      "title": "苏格拉底与自我认识",
+      "path": "lessons/02.md",
+      "status": "discussed"
+    },
+    {
+      "id": 3,
+      "title": "知识、信念与运气",
+      "path": "lessons/03.md",
+      "status": "discussed"
+    },
+    {
+      "id": 4,
+      "title": "柏拉图的洞穴寓言",
+      "path": "lessons/04.md",
+      "status": "discussed"
+    },
+    {
+      "id": 5,
+      "title": "笛卡尔的普遍怀疑",
+      "path": "lessons/05.md",
+      "status": "discussed"
+    },
+    {
+      "id": 6,
+      "title": "明希豪森三难困境",
+      "path": "lessons/06.md",
+      "status": "awaiting_response"
+    }
+  ],
+  "current": 6,
+  "discussion": "lessons/06-discussion.md",
+  "pending": [
+    "06.1",
+    "06.2",
+    "06.3",
+    "06.final"
+  ],
+  "next_action": "从06.1开始，请学习者选出愿意接受的起点并给一个理由。若已有回答，先记录并讨论。",
+  "proposed_next": "形式逻辑：必要条件、充分条件与反例。课号待定。"
+}
